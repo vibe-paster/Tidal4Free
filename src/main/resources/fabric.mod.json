@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "tidal",
+  "version": "2.0",
+  "name": "Tidal",
+  "description": "2b2t/Anarchy Utility Mod",
+  "authors": ["linus"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["net.tidal.client.TidalMod"]
+  },
+  "mixins": ["mixins.tidal.json"],
+  "accessWidener": "tidal.accesswidener",
+  "depends": {
+    "java": ">=21",
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.4",
+    "fabric-api": "*"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/DiscordIPC-18b6096.jar"
+    },
+    {
+      "file": "META-INF/jars/jlayer-1.0.1.4.jar"
+    },
+    {
+      "file": "META-INF/jars/json-20171018.jar"
+    },
+    {
+      "file": "META-INF/jars/mp3spi-1.9.5.4.jar"
+    },
+    {
+      "file": "META-INF/jars/tritonus-share-0.3.7.4.jar"
+    }
+  ]
+}

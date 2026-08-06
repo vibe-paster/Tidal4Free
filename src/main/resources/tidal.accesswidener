@@ -1,0 +1,18 @@
+accessWidener	v1	intermediary
+accessible	class	net/minecraft/class_2824$class_5907
+accessible	class	net/minecraft/class_2824$class_5910
+accessible	class	net/minecraft/class_2824$class_5906
+accessible	field	net/minecraft/class_2824	field_29170	Lnet/minecraft/class_2824$class_5906;
+accessible	class	net/minecraft/class_332$class_8214
+accessible	field	net/minecraft/class_332$class_8214	field_43099	Ljava/util/Deque;
+accessible	class	net/minecraft/class_310$class_8764
+accessible	field	net/minecraft/class_1309	field_6276	Lnet/minecraft/class_1282;
+accessible	field	net/minecraft/class_1309	field_6226	J
+accessible	field	net/minecraft/class_1657	field_7491	Lnet/minecraft/class_2940;
+accessible	method	net/minecraft/class_918	method_30114	(Lnet/minecraft/class_4597;Lnet/minecraft/class_1921;Lnet/minecraft/class_4587$class_4665;)Lnet/minecraft/class_4588;
+accessible	method	net/minecraft/class_918	method_23182	(Lnet/minecraft/class_1087;[IIILnet/minecraft/class_4587;Lnet/minecraft/class_4588;)V
+accessible	class	net/minecraft/class_10151$class_10170
+accessible	method	net/minecraft/class_10151	method_62948	(Lnet/minecraft/class_10156;Lnet/minecraft/class_10157;Lnet/minecraft/class_10141;Lnet/minecraft/class_10141;)Lnet/minecraft/class_5944;
+accessible	class	net/minecraft/class_677$class_680
+accessible	method	net/minecraft/class_677$class_680	method_3027	(Z)V
+accessible	method	net/minecraft/class_677$class_680	method_3026	(Z)V
