@@ -6,4 +6,6 @@ since tidal client uses code from homovore which is licensed under the affero gp
 
 might have malware in it and probably won't build properly since there was some dependencies i can't be bothered to add. will fix that at some point.
 
+also some of this shit lowkey didn't get remapped properly
+
 <sup><sub>free my nigga jacob butler</sub></sup>
